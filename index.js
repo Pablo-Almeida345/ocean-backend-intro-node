@@ -7,7 +7,7 @@ app.get('/', (req, res) => {
 })
 
 app.get('/oi', (req, res) => {
-    res.send('Hello World')
+    res.send('Olá, Mundo')
 })
 
 app.listen(3000, () => {
